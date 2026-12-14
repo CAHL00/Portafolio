@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de evidencias de Cómputo en la Nube. Ingeniería en Sistemas Computacionales, Instituto Tecnológico de Saltillo.">
+  <meta name="author" content="Carlos Antonio López Hernandez">
+  <title>Cómputo en la Nube · Portafolio de evidencias</title>
+  <link rel="icon" href="recursos/libro.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos/portafolio.css">
+  <script defer src="scripts/portafolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="campus" viewBox="0 0 36 36">
+      <path d="M2 12 18 4l16 8v2H2zM4 29h28M2 32h32M7 17v9m7-9v9m8-9v9m7-9v9" stroke-width="2.1"/>
+      <circle cx="18" cy="10" r="1.4" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="imprimir" viewBox="0 0 24 24"><path d="M6 9V3h12v6m0 8h2a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2m0-3h12v7H6zM18 12h.5"/></symbol>
+    <symbol id="casa" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="imagenes" viewBox="0 0 24 24"><rect x="6" y="3" width="16" height="15" rx="2"/><path d="m6 15 4-4 3 3 4-5 5 5M2 7v12a3 3 0 0 0 3 3h13"/><circle cx="11" cy="7.5" r="1.25"/></symbol>
+    <symbol id="texto" viewBox="0 0 24 24"><path d="M5 3h10l5 5v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm9 0v6h6m-12 4h8m-8 4h6m-6-8h2"/></symbol>
+    <symbol id="libro" viewBox="0 0 24 24"><path d="M12 6C10 4 5 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-3 0-8 0-10 2v15"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="cerrar" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="siguiente" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="ampliar" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="mas" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="menos" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="externo" viewBox="0 0 24 24"><path d="M7 17 18 6M7 6h11v11"/></symbol>
+    <symbol id="persona" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 21v-1.5a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5V21Z"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="menu-button" type="button" aria-controls="indice" aria-expanded="false" aria-label="Abrir menú"><svg><use href="#menu"/></svg></button>
+      <a class="institution" href="#inicio">
+        <svg aria-hidden="true"><use href="#campus"/></svg>
+        <span>Instituto Tecnológico de Saltillo</span>
+      </a>
+      <div class="tools">
+        <button class="search-button" type="button" aria-haspopup="dialog" aria-label="Buscar en el portafolio">
+          <svg aria-hidden="true"><use href="#lupa"/></svg><span>Buscar en el portafolio</span><kbd>Ctrl K</kbd>
+        </button>
+        <button class="print-button" type="button" aria-label="Imprimir portafolio completo" title="Imprimir portafolio completo">
+          <svg aria-hidden="true"><use href="#imprimir"/></svg><span>Imprimir</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+    <div class="scrim" hidden></div>
+    <nav id="indice" aria-label="Índice del portafolio">
+      <a href="#inicio" aria-current="page"><svg aria-hidden="true"><use href="#casa"/></svg>Inicio</a>
+      <h2>Unidades</h2>
+      <a href="#fundamentos"><span>01</span>Fundamentos</a>
+      <a href="#arquitectura"><span>02</span>Arquitectura de la nube</a>
+      <a href="#desarrollo"><span>03</span>Desarrollo de aplicaciones</a>
+      <a href="#seguridad"><span>04</span>Seguridad</a>
+      <a href="#caso"><span>05</span>Caso de estudio PRISMA</a>
+      <hr>
+      <h2>Recursos</h2>
+      <a href="#evidencias"><svg aria-hidden="true"><use href="#imagenes"/></svg>Evidencias</a>
+      <a href="#conclusiones"><svg aria-hidden="true"><use href="#texto"/></svg>Conclusiones</a>
+      <a href="#referencias"><svg aria-hidden="true"><use href="#libro"/></svg>Referencias</a>
+    </nav>
+    <main id="contenido" tabindex="-1">
+      <!-- Cada artículo se puede consultar por su enlace permanente. -->
+      <article id="inicio" aria-labelledby="nombre-asignatura">
+        <header class="cover">
+          <div class="cover-copy">
+            <p class="eyebrow">Portafolio de evidencias</p>
+            <h1 id="nombre-asignatura">Cómputo en la Nube</h1>
+            <p class="degree">Ingeniería en Sistemas Computacionales</p>
+            <p class="byline"><svg aria-hidden="true"><use href="#persona"/></svg>Carlos Antonio López Hernandez <span>No. de control 22050709</span></p>
+          </div>
+          <img src="recursos/infraestructura.svg" width="460" height="282" alt="">
+        </header>
+        <section id="presentacion">
+          <h2>Presentación</h2>
+          <p>En este portafolio relaciono las cinco unidades de la asignatura con ejemplos de un entorno empresarial. A partir de las capturas de una máquina virtual, una consola de respaldos y una aplicación web, analizo qué se necesita para ofrecer un servicio en la nube.</p>
+          <p>En el caso de <a href="#caso">PRISMA</a>, una aplicación de asistencia técnica, comparo la arquitectura propuesta con las <a href="#evidencias">evidencias disponibles</a> para identificar qué aspectos se pueden comprobar.</p>
+        </section>
+        <section id="unidades">
+          <h2>Unidades de aprendizaje</h2>
+          <ol class="unit-list">
+            <li><a href="#fundamentos"><span>01</span><div><strong>Introducción y fundamentos del cómputo en la nube</strong>Características, modelos de servicio y formas de implementación.</div><svg aria-hidden="true"><use href="#siguiente"/></svg></a></li>
+            <li><a href="#arquitectura"><span>02</span><div><strong>Arquitectura de la nube</strong>Virtualización, recursos de un servidor y administración de infraestructura.</div><svg aria-hidden="true"><use href="#siguiente"/></svg></a></li>
+            <li><a href="#desarrollo"><span>03</span><div><strong>Consideraciones para el desarrollo</strong>Arquitectura cliente-servidor, procesamiento y almacenamiento de datos.</div><svg aria-hidden="true"><use href="#siguiente"/></svg></a></li>
+            <li><a href="#seguridad"><span>04</span><div><strong>Seguridad</strong>Control de acceso, respaldos y recuperación del servicio.</div><svg aria-hidden="true"><use href="#siguiente"/></svg></a></li>
+            <li><a href="#caso"><span>05</span><div><strong>Diseño y desarrollo de una aplicación informática en la nube</strong>Estudio de PRISMA, una aplicación web de soporte y mantenimiento.</div><svg aria-hidden="true"><use href="#siguiente"/></svg></a></li>
+          </ol>
+        </section>
+      </article>
+
+      <article id="fundamentos">
+        <header class="chapter">
+          <p class="eyebrow">Unidad 01</p>
+          <h1>Introducción y fundamentos del cómputo en la nube</h1>
+          <p>Dos aplicaciones pueden abrirse de la misma forma en un navegador y utilizar infraestructuras muy distintas. Para distinguirlas conviene investigar cómo se obtienen, comparten y liberan sus recursos.</p>
+        </header>
+        <section id="caracteristicas">
+          <h2>¿Qué distingue a un servicio en la nube?</h2>
+          <p>El cómputo en la nube permite obtener por red recursos configurables de un conjunto compartido. Una organización puede solicitar capacidad cuando la necesita y devolverla cuando deja de utilizarla. El <a href="#nist-nube">NIST identifica cinco características esenciales</a> que ayudan a reconocer este modelo.</p>
+          <dl class="definitions">
+            <dt>Autoservicio bajo demanda</dt><dd>El consumidor puede aprovisionar recursos, como espacio en disco, sin que el proveedor intervenga manualmente en cada solicitud.</dd>
+            <dt>Acceso amplio por red</dt><dd>El servicio se usa mediante mecanismos estándar desde distintos tipos de equipos. La red puede ser interna.</dd>
+            <dt>Agrupación de recursos</dt><dd>El proveedor distribuye capacidad física y virtual entre varios consumidores y la reasigna de acuerdo con la demanda.</dd>
+            <dt>Elasticidad rápida</dt><dd>La capacidad puede aumentar ante un pico de trabajo y reducirse cuando este termina.</dd>
+            <dt>Servicio medido</dt><dd>El sistema mide el consumo por servicio y ofrece datos para supervisarlo y optimizarlo. La medición también resulta útil sin facturación externa.</dd>
+          </dl>
+        </section>
+        <section id="servicios">
+          <h2>Modelos de servicio</h2>
+          <p>Para comparar los modelos, supongamos que un área de mantenimiento necesita registrar fallas. La decisión depende de cuánto quiere administrar por su cuenta. <a class="cite" href="#nist-nube" aria-label="Fuente 4">[4]</a></p>
+          <table>
+            <thead><tr><th scope="col">Modelo</th><th scope="col">Qué recibe el área</th><th scope="col">Qué le corresponde</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">IaaS <small>Infraestructura como servicio</small></th><td>Máquinas virtuales, red y almacenamiento.</td><td>Configurar el sistema operativo, instalar la aplicación y mantenerla actualizada.</td></tr>
+              <tr><th scope="row">PaaS <small>Plataforma como servicio</small></th><td>Un entorno administrado donde ejecutar su código.</td><td>Desarrollar el formulario, definir las reglas y gestionar los datos.</td></tr>
+              <tr><th scope="row">SaaS <small>Software como servicio</small></th><td>Una aplicación lista para registrar y consultar fallas.</td><td>Gestionar el uso, los permisos disponibles y la información que incorpora.</td></tr>
+            </tbody>
+          </table>
+          <p>Una interfaz web es compatible con los tres escenarios. El dato decisivo es qué parte del sistema administra el proveedor y cuál queda a cargo del consumidor.</p>
+        </section>
+        <section id="implementacion">
+          <h2>Modelos de implementación</h2>
+          <p>El modelo de implementación indica quién puede utilizar la infraestructura y cómo se relaciona con otros entornos. Es una clasificación independiente de IaaS, PaaS y SaaS.</p>
+          <ul>
+            <li><strong>Pública.</strong> Un proveedor ofrece recursos al público en general. Cada cliente puede restringir el acceso a sus datos.</li>
+            <li><strong>Privada.</strong> La infraestructura se destina al uso exclusivo de una organización. Puede operarla un tercero y estar fuera de sus instalaciones.</li>
+            <li><strong>Comunitaria.</strong> Varias organizaciones con requisitos comunes, por ejemplo de seguridad, comparten una nube reservada para esa comunidad.</li>
+            <li><strong>Híbrida.</strong> Se integran dos o más nubes distintas que conservan su identidad y permiten trasladar aplicaciones o datos entre ellas. <a class="cite" href="#nist-nube" aria-label="Fuente 4">[4]</a></li>
+          </ul>
+        </section>
+        <section id="beneficios">
+          <h2>Ventajas, costos y riesgos</h2>
+          <p>Un entorno temporal de pruebas muestra la ventaja del aprovisionamiento bajo demanda. El equipo puede solicitar recursos sin comprar otro servidor y liberarlos al terminar. Si olvida retirar los discos o detener las instancias, seguirá consumiendo capacidad y podría generar cargos.</p>
+          <p>Delegar la operación de una plataforma reduce tareas de mantenimiento, pero puede dificultar una migración si la aplicación depende de funciones exclusivas del proveedor. También hay que evaluar la conectividad, el tratamiento de los datos y las opciones de recuperación ante fallas. <a class="cite" href="#nist-riesgos" aria-label="Fuente 11">[11]</a></p>
+          <aside><h3>¿Una máquina virtual equivale a una nube privada?</h3><p>En la <a href="#ev-servidor">consola del servidor</a> se observa consumo de recursos. Para clasificar el entorno como nube privada se necesitaría, entre otras cosas, conocer cómo solicitan capacidad los usuarios y cómo se ajusta a la demanda.</p></aside>
+        </section>
+      </article>
+
+      <article id="arquitectura">
+        <header class="chapter">
+          <p class="eyebrow">Unidad 02</p>
+          <h1>Arquitectura de la nube</h1>
+          <p>La infraestructura aporta capacidad de cómputo, red y almacenamiento. La capa de administración permite asignarla, supervisar su uso y atender incidentes.</p>
+        </header>
+        <section id="virtualizacion">
+          <h2>Del servidor físico a la máquina virtual</h2>
+          <p>Un servidor físico reúne procesadores, memoria, interfaces de red y acceso a discos. El <strong>hipervisor</strong> distribuye estos recursos y presenta hardware virtual a cada máquina virtual (VM). Así, varias VM pueden ejecutar sus propios sistemas operativos y aplicaciones en el mismo equipo. <a class="cite" href="#nist-vm" aria-label="Fuente 5">[5]</a></p>
+          <figure class="diagram">
+            <div class="stack">
+              <div>Máquina virtual A<small>Aplicación y sistema invitado</small></div>
+              <div>Máquina virtual B<small>Aplicación y sistema invitado</small></div>
+              <div>Hipervisor</div>
+              <div>Servidor físico<small>CPU, memoria, red y almacenamiento</small></div>
+            </div>
+            <figcaption>Ejemplo de dos sistemas invitados que comparten recursos de un servidor mediante un hipervisor.</figcaption>
+          </figure>
+          <p>El aislamiento permite administrar cada sistema invitado por separado. Aun así, la falla del equipo físico puede afectar a todas las máquinas que aloja. La continuidad depende del diseño de la infraestructura y de los procedimientos de recuperación.</p>
+        </section>
+        <section id="vsphere">
+          <h2>Administración con VMware vSphere</h2>
+          <p>VMware vSphere es la plataforma de virtualización prevista en la <a href="#propuesta">propuesta de PRISMA</a>. En esta familia de herramientas, ESXi cumple la función de hipervisor y vCenter Server permite administrar de forma centralizada hosts, redes y máquinas virtuales. <a class="cite" href="#broadcom" aria-label="Fuente 6">[6]</a></p>
+          <p>El resumen de la VM permite supervisar recursos, configurar permisos y consultar redes, almacenes e instantáneas. La captura pública conserva las unidades de medida del panel de uso y omite los valores operativos del servidor.</p>
+          <table>
+            <thead><tr><th scope="col">Recurso</th><th scope="col">Unidad</th><th scope="col">Interpretación</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">CPU</th><td>MHz</td><td>Procesamiento utilizado en el momento de la lectura. Para valorar la carga hay que conocer también la capacidad asignada.</td></tr>
+              <tr><th scope="row">Memoria</th><td>GB</td><td>Memoria en uso. El margen disponible se estima comparando el consumo con la asignación total.</td></tr>
+              <tr><th scope="row">Almacenamiento</th><td>GB</td><td>Espacio ocupado por la VM. Para distinguir los datos de la aplicación de otros archivos se requiere un desglose del disco.</td></tr>
+            </tbody>
+          </table>
+          <p>Para dimensionar el servidor convendría comparar el consumo a lo largo de varios turnos con la demanda de consultas. Una lectura aislada no permite establecer la carga máxima ni la capacidad necesaria para ejecutar un modelo local.</p>
+          <a class="evidence-link" href="#ev-servidor"><svg aria-hidden="true"><use href="#imagenes"/></svg>Ver evidencia 01 · Resumen de la máquina virtual<svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        </section>
+        <section id="plataformas">
+          <h2>Elección de plataforma y almacenamiento</h2>
+          <p>El nivel de control determina qué plataforma conviene elegir. Con <a href="#aws">Amazon EC2</a> se elige una instancia virtual y se administra el sistema invitado. Con <a href="#google">Google App Engine</a> se despliega código en una plataforma administrada. Son ejemplos de IaaS y PaaS, respectivamente, y sirven de referencia para entender qué tareas asume cada parte.</p>
+          <p>También importa qué se va a guardar. Un motor relacional permite asociar un folio, un equipo y un turno mediante registros consultables. Un repositorio de archivos puede conservar la representación en PDF. Si ambos se utilizan, conviene mantener un identificador común y comprobar que los dos se puedan recuperar juntos.</p>
+        </section>
+      </article>
+
+      <article id="desarrollo">
+        <header class="chapter">
+          <p class="eyebrow">Unidad 03</p>
+          <h1>Consideraciones para el desarrollo</h1>
+          <p>Al diseñar una aplicación web hay que decidir dónde se validan las entradas, qué información debe persistir y cómo responder si una operación se interrumpe.</p>
+        </header>
+        <section id="cliente-servidor">
+          <h2>Cómo viaja una solicitud</h2>
+          <p>En una arquitectura cliente-servidor, el navegador envía una petición HTTP y recibe una respuesta con un código de estado y, cuando corresponde, contenido. El servidor puede consultar datos, aplicar reglas o generar un documento antes de responder. <a class="cite" href="#mdn" aria-label="Fuente 9">[9]</a></p>
+          <p>El formulario de fallas permite razonar sobre tres responsabilidades. El recorrido siguiente describe un diseño posible para esa operación.</p>
+          <ol class="steps">
+            <li><strong>Presentación.</strong> El navegador recoge la estación, el equipo y el síntoma. Puede avisar que falta un campo obligatorio antes de enviar los datos.</li>
+            <li><strong>Lógica de aplicación.</strong> Una interfaz de programación (API) recibe la solicitud. El servidor comprueba los permisos y vuelve a validar los datos, por ejemplo que los minutos de paro sean un número no negativo. <a class="cite" href="#validacion" aria-label="Fuente 10">[10]</a></li>
+            <li><strong>Persistencia y respuesta.</strong> El sistema guarda el registro, asigna un folio y comunica el resultado. Si se necesita un PDF, puede generarlo a partir de los campos almacenados.</li>
+          </ol>
+          <p>En el <a href="#ev-formulario">formulario</a> y el <a href="#ev-reporte">reporte de falla</a> se pueden comparar el tipo de máquina, el estado y la organización de los campos. Para verificar la persistencia habría que recuperar el registro en una sesión nueva y contrastarlo con el documento.</p>
+        </section>
+        <section id="escalado">
+          <h2>Desarrollo para varias instancias</h2>
+          <p>En una instalación de un solo servidor es habitual que la aplicación lea archivos de su disco local. Al distribuir las solicitudes entre varias instancias, el servidor que recibe la segunda petición puede ser distinto del primero.</p>
+          <p>Por ejemplo, si una instancia guarda el PDF en su propio disco, otra podría no encontrarlo al recibir la solicitud de descarga. Un repositorio persistente compartido y un identificador estable permiten separar la vida del documento de la vida de cada instancia. Este principio facilita el <a href="#azure">escalado horizontal</a>, que consiste en aumentar o disminuir el número de instancias.</p>
+          <aside><h3>¿Qué ocurre si la respuesta se pierde?</h3><p>Un reintento después de un corte de red podría duplicar el reporte. Una opción de diseño consiste en enviar un identificador único por operación. Si llega otra solicitud con el mismo identificador, el servidor devuelve el folio existente. Esta propiedad se conoce como <a href="#reintentos">idempotencia</a>.</p></aside>
+        </section>
+        <section id="entornos">
+          <h2>Preparación y despliegue</h2>
+          <p>El control de versiones identifica el código que se va a desplegar. Un archivo de dependencias fija las bibliotecas necesarias y la configuración de cada entorno proporciona las rutas y parámetros de conexión. Las credenciales deben mantenerse fuera del repositorio. <a class="cite" href="#configuracion" aria-label="Fuente 16">[16]</a></p>
+          <p>Antes de publicar una versión conviene comprobar el alta y la consulta de un registro con datos de prueba, verificar qué sucede si falla el almacenamiento y conservar una versión anterior para revertir el cambio. Son criterios para evaluar una implementación. Las capturas no identifican un lenguaje, motor de base de datos o proceso de despliegue concreto.</p>
+        </section>
+      </article>
+
+      <article id="seguridad">
+        <header class="chapter">
+          <p class="eyebrow">Unidad 04</p>
+          <h1>Seguridad</h1>
+          <p>Un reporte de mantenimiento debe estar disponible cuando se necesita, conservar íntegro su contenido y ser accesible únicamente para las personas autorizadas.</p>
+        </header>
+        <section id="identidad">
+          <h2>Identidad y control de acceso</h2>
+          <p>La <strong>autenticación</strong> comprueba la identidad del usuario. La <strong>autorización</strong> decide qué operaciones puede realizar sobre cada recurso. Estar conectado a una intranet solo indica que existe una ruta de red hacia el servicio.</p>
+          <p>Según el principio de mínimo privilegio, un usuario que consulta manuales podría tener permiso de lectura sin poder reemplazarlos. El servidor debe verificar el permiso en cada solicitud, incluso cuando la interfaz oculta las opciones de edición. Para cuentas con permisos elevados es recomendable añadir un segundo factor de autenticación. <a class="cite" href="#owasp" aria-label="Fuente 12">[12]</a></p>
+          <p>La propuesta considera usuarios, roles y departamentos. Usar el departamento para orientar una búsqueda es distinto de restringir el acceso a un documento. Las imágenes muestran filtros de consulta, pero no una prueba de permisos entre cuentas.</p>
+        </section>
+        <section id="riesgos">
+          <h2>Riesgos y medidas de prevención</h2>
+          <p>Las responsabilidades cambian según el modelo de servicio. En IaaS, por ejemplo, el cliente suele actualizar el sistema invitado. En SaaS el proveedor mantiene la aplicación, mientras la organización conserva decisiones sobre sus usuarios y sus datos. <a class="cite" href="#nist-riesgos" aria-label="Fuente 11">[11]</a></p>
+          <table>
+            <thead><tr><th scope="col">Riesgo</th><th scope="col">Consecuencia</th><th scope="col">Medida recomendada</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Permisos excesivos</th><td>Exposición de manuales internos.</td><td>Revisar privilegios y retirar accesos al cambiar de función.</td></tr>
+              <tr><th scope="row">Alteración de documentos</th><td>Consulta de una versión incorrecta.</td><td>Registrar autor y fecha, conservar versiones y revisar los cambios.</td></tr>
+              <tr><th scope="row">Interrupción del servicio</th><td>Falta de acceso al historial durante un turno.</td><td>Supervisar dependencias, definir un procedimiento alterno y ensayar la recuperación.</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section id="recuperacion">
+          <h2>Respaldos, recuperación y continuidad</h2>
+          <p>Un respaldo permite recuperar una versión anterior de la información. La disponibilidad depende además de que el servidor, la red y el almacenamiento respondan a tiempo. La continuidad exige decidir cómo mantener la actividad mientras se recupera el servicio.</p>
+          <p>En la consola de respaldos, <em lang="en">Stopped</em> describe el estado actual de una tarea y <em lang="en">Success</em> el resultado de la última ejecución. Una tarea detenida puede haber terminado correctamente. Para validar una copia se requiere una restauración de prueba, idealmente en un entorno aislado.</p>
+          <dl class="definitions">
+            <dt>RPO · Punto de recuperación</dt><dd>Indica hasta qué momento se deben recuperar los datos. En un registro de fallas, ayuda a delimitar el intervalo de trabajo que la organización podría perder.</dd>
+            <dt>RTO · Tiempo de recuperación</dt><dd>Indica el plazo objetivo para restablecer el servicio tras una interrupción. Se contrasta con el tiempo que toma recuperarlo en una prueba. <a class="cite" href="#continuidad" aria-label="Fuente 13">[13]</a></dd>
+          </dl>
+          <p>Una prueba útil recuperaría un registro y su PDF, comprobaría que los folios coinciden y verificaría los permisos de lectura. Las evidencias no incluyen valores de RPO o RTO ni resultados de restauración.</p>
+          <a class="evidence-link" href="#ev-respaldos"><svg aria-hidden="true"><use href="#imagenes"/></svg>Ver evidencia 02 · Tareas de respaldo<svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        </section>
+      </article>
+
+      <article id="caso">
+        <header class="chapter">
+          <p class="eyebrow">Unidad 05</p>
+          <h1>Diseño y desarrollo de una aplicación informática en la nube</h1>
+          <p>El caso de PRISMA permite aplicar criterios de diseño, infraestructura y seguridad a una aplicación interna de asistencia técnica.</p>
+        </header>
+        <section id="problema">
+          <h2>Caso de estudio PRISMA</h2>
+          <p>En la planta industrial del caso de estudio, la información sobre fallas está repartida entre manuales, procedimientos e historiales. Si una incidencia vuelve a presentarse en otro turno, localizar la solución anterior puede depender de que esté disponible quien la atendió.</p>
+          <p>PRISMA, <em>Plataforma de Respuesta Inteligente para Soporte y Mantenimiento Asistido</em>, propone reunir ese material y facilitar su consulta mediante una aplicación web. Su alcance incluye un prototipo y una prueba piloto controlada. La operación definitiva en producción queda fuera de esa etapa. <a class="cite" href="#propuesta" aria-label="Fuente 2">[2]</a></p>
+        </section>
+        <section id="diseno-propuesto">
+          <h2>Infraestructura y procesamiento propuestos</h2>
+          <p>El diseño prevé acceso desde navegadores corporativos por la intranet, alojamiento en infraestructura virtualizada con VMware vSphere y procesamiento local de la información. Se busca evitar el envío de documentación interna a servicios públicos de inteligencia artificial.</p>
+          <p>La propuesta distingue una base de datos para registros de la aplicación y una base de conocimiento para documentos técnicos. Plantea utilizar <strong>generación aumentada por recuperación (RAG)</strong>. Primero se buscarían fragmentos relevantes de manuales o reportes autorizados. Después, un modelo local los utilizaría como contexto para elaborar una respuesta con referencias.</p>
+          <p>Al elegir entre herramientas de código abierto y herramientas propietarias conviene revisar sus licencias, las restricciones de uso de los modelos y los recursos de ejecución. El anexo de riesgos identifica posibles incompatibilidades de licencia y capacidad insuficiente. Estas consideraciones orientan la selección sin atribuir al prototipo una tecnología específica de IA. <a class="cite" href="#propuesta" aria-label="Fuente 2">[2]</a></p>
+        </section>
+        <section id="alcance">
+          <h2>Qué se puede comprobar</h2>
+          <table>
+            <thead><tr><th scope="col">Componente</th><th scope="col">Evidencia disponible</th><th scope="col">Por verificar</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Alojamiento</th><td>El documento de evidencias identifica una <a href="#ev-servidor">máquina virtual</a> como servidor del programa.</td><td>Ruta de acceso por intranet y mecanismo de aprovisionamiento y elasticidad.</td></tr>
+              <tr><th scope="row">Consulta</th><td>El <a href="#ev-consulta">asistente</a> presenta una respuesta con fuentes de un reporte y un manual.</td><td>Modelo utilizado, lugar de procesamiento, recuperación de los fragmentos y precisión de la respuesta.</td></tr>
+              <tr><th scope="row">Registro</th><td>El <a href="#ev-formulario">formulario</a> y el <a href="#ev-reporte">reporte</a> coinciden en el tipo de máquina y el estado.</td><td>Guardado, consulta posterior y generación automática del archivo.</td></tr>
+              <tr><th scope="row">Continuidad</th><td>La <a href="#ev-respaldos">lista de respaldos</a> muestra tareas de VMware.</td><td>Inclusión de los datos de PRISMA y restauración satisfactoria.</td></tr>
+            </tbody>
+          </table>
+          <aside><h3>Alcance de la clasificación</h3><p>La propuesta utiliza el término «nube privada». La evidencia respalda el uso de virtualización, pero faltan datos sobre las <a href="#caracteristicas">características del servicio</a> para confirmar esa clasificación. Tampoco permite afirmar que PRISMA se entregue como SaaS.</p></aside>
+        </section>
+        <section id="evaluacion">
+          <h2>Cómo evaluar el prototipo</h2>
+          <p>Para evaluar una consulta se podría comparar cada afirmación con la página citada y pedir a un especialista que revise su pertinencia. Para evaluar el registro se podría recuperar un folio desde otra sesión y cotejar sus campos con el PDF. Ambas pruebas permitirían pasar de la observación de pantallas a la verificación de operaciones.</p>
+          <p>La propuesta también plantea cubrir los distintos turnos. Confirmar disponibilidad continua o una reducción en los tiempos de diagnóstico requeriría observaciones a lo largo del tiempo y una referencia de comparación. El material no incluye esos resultados.</p>
+        </section>
+      </article>
+
+      <article id="evidencias">
+        <header class="chapter">
+          <p class="eyebrow">Registro gráfico</p>
+          <h1>Evidencias</h1>
+          <p>Las cinco capturas del <a href="#documento">documento de evidencias</a> muestran la administración de servidores y las funciones de una aplicación web.</p>
+          <p class="privacy-note">Los bloques grises protegen datos personales y operativos. Se conservaron los campos, las unidades de medida, los estados y las referencias necesarios para el análisis.</p>
+        </header>
+        <section class="evidence" id="ev-servidor">
+          <div class="description">
+            <p class="kicker">Evidencia 01 <a href="#vsphere">Arquitectura</a></p>
+            <h2>Resumen de la máquina virtual</h2>
+            <p>La consola reúne las opciones de supervisión, el acceso al sistema invitado y los indicadores de CPU, memoria y almacenamiento. El documento de evidencias identifica esta máquina como el servidor del programa.</p>
+            <p>El panel de <strong>infraestructura virtualizada</strong> distingue el procesamiento en MHz de la memoria y el almacenamiento en GB. Sus lecturas corresponden a la VM completa y no permiten aislar el consumo de la aplicación.</p>
+          </div>
+          <a class="preview" href="recursos/evidencias/maquina-virtual-publica.png" aria-label="Ampliar evidencia 01. Resumen de la máquina virtual">
+            <img src="recursos/evidencias/maquina-virtual-publica.png" alt="Panel de una máquina virtual con uso de CPU, memoria y almacenamiento." width="1036" height="609">
+            <span><svg aria-hidden="true"><use href="#ampliar"/></svg>Ampliar imagen</span>
+          </a>
+        </section>
+        <section class="evidence" id="ev-respaldos">
+          <div class="description">
+            <p class="kicker">Evidencia 02 <a href="#recuperacion">Seguridad</a></p>
+            <h2>Tareas de respaldo</h2>
+            <p>En la lista de trabajos de tipo <em lang="en">VMware Backup</em>, varias filas muestran el estado <em lang="en">Stopped</em> y el último resultado <em lang="en">Success</em>. También se distinguen tareas sin programación y tareas deshabilitadas.</p>
+            <p>La consola sirve para supervisar las copias. El resultado de una ejecución no confirma qué datos de PRISMA se incluyeron ni si se probó su <strong>recuperación</strong>.</p>
+          </div>
+          <a class="preview" href="recursos/evidencias/respaldos-publica.png" aria-label="Ampliar evidencia 02. Tareas de respaldo">
+            <img src="recursos/evidencias/respaldos-publica.png" alt="Trabajos VMware Backup con estado y último resultado visibles. Los nombres y horarios están ocultos." width="1204" height="529">
+            <span><svg aria-hidden="true"><use href="#ampliar"/></svg>Ampliar imagen</span>
+          </a>
+        </section>
+        <section class="evidence" id="ev-reporte">
+          <div class="description">
+            <p class="kicker">Evidencia 03 <a href="#cliente-servidor">Desarrollo</a></p>
+            <h2>Reporte de falla de maquinaria</h2>
+            <p>El reporte organiza el síntoma, la causa raíz y las acciones en filas independientes. En la tabla superior se leen la categoría «Robots» y el estado «Resuelto».</p>
+            <p>Esta <strong>salida documental</strong> permite comparar la estructura del reporte con los campos del <a href="#ev-formulario">formulario</a>. Para confirmar que ambos corresponden al mismo registro se necesitaría cotejar el folio en el sistema de origen.</p>
+          </div>
+          <a class="preview" href="recursos/evidencias/reporte-publica.png" aria-label="Ampliar evidencia 03. Reporte de falla de maquinaria">
+            <img src="recursos/evidencias/reporte-publica.png" alt="Reporte de falla con categoría Robots y estado Resuelto. El folio, el personal y los detalles de la intervención están ocultos." width="1105" height="1430">
+            <span><svg aria-hidden="true"><use href="#ampliar"/></svg>Ampliar imagen</span>
+          </a>
+        </section>
+        <section class="evidence" id="ev-consulta">
+          <div class="description">
+            <p class="kicker">Evidencia 04 <a href="#diseno-propuesto">Caso de estudio</a></p>
+            <h2>Consulta técnica con fuentes</h2>
+            <p>La respuesta incluye tres referencias numeradas que corresponden al panel de fuentes. La primera remite a un reporte y las otras dos a páginas de un manual. Los filtros permiten delimitar el material de consulta.</p>
+            <p>La <strong>trazabilidad</strong> permite contrastar una respuesta con sus fuentes. Esta vista muestra cómo se presentan las referencias. Para comprobar el método de recuperación o la ejecución local del modelo se necesitaría evidencia adicional.</p>
+          </div>
+          <a class="preview" href="recursos/evidencias/consulta-publica.png" aria-label="Ampliar evidencia 04. Consulta técnica con fuentes">
+            <img src="recursos/evidencias/consulta-publica.png" alt="Interfaz del asistente de PRISMA con filtros, pregunta, respuesta y referencias numeradas." width="1400" height="900">
+            <span><svg aria-hidden="true"><use href="#ampliar"/></svg>Ampliar imagen</span>
+          </a>
+        </section>
+        <section class="evidence" id="ev-formulario">
+          <div class="description">
+            <p class="kicker">Evidencia 05 <a href="#cliente-servidor">Desarrollo</a></p>
+            <h2>Registro de una incidencia</h2>
+            <p>El formulario separa los datos generales, la máquina, la falla y su solución. Los campos de tipo de máquina y estado muestran «Robots» y «Resuelto», valores que también aparecen en el <a href="#ev-reporte">reporte de falla</a>.</p>
+            <p>La <strong>captura estructurada</strong> facilita validar y buscar datos por campo. El botón «Guardar y generar PDF» indica la operación prevista. La captura no incluye una confirmación de guardado.</p>
+          </div>
+          <a class="preview" href="recursos/evidencias/formulario-publica.png" aria-label="Ampliar evidencia 05. Registro de una incidencia">
+            <img src="recursos/evidencias/formulario-publica.png" alt="Formulario de PRISMA con datos del turno, máquina, falla y acción para guardar y generar un PDF." width="1385" height="1256">
+            <span><svg aria-hidden="true"><use href="#ampliar"/></svg>Ampliar imagen</span>
+          </a>
+        </section>
+      </article>
+
+      <article id="conclusiones">
+        <header class="chapter">
+          <p class="eyebrow">Reflexión final</p>
+          <h1>Conclusiones</h1>
+        </header>
+        <section id="reflexion">
+          <h2>La diferencia entre alojar y ofrecer un servicio</h2>
+          <p>Al revisar la consola de la máquina virtual pude identificar recursos de cómputo, memoria y almacenamiento. La pregunta que me ayudó a distinguir virtualización de nube fue quién puede solicitar esos recursos y qué ocurre cuando cambia la demanda. Para responderla tendría que conocer el proceso de aprovisionamiento además de observar el consumo.</p>
+          <p>En una empresa, elegir entre infraestructura, plataforma o software como servicio cambia el trabajo que realiza el equipo de sistemas. Si el área necesita controlar el sistema operativo, una máquina virtual ofrece esa posibilidad y exige mantenerla. Si la prioridad es desarrollar la aplicación, una plataforma administrada puede reducir parte de esa carga. La decisión también depende de dónde se permite procesar la información.</p>
+        </section>
+        <section id="lecciones">
+          <h2>Lo que aporta el caso de estudio</h2>
+          <p>Al comparar el formulario con el reporte pude reconocer cómo los datos de entrada se organizan en un documento. Dos incidencias pueden compartir el tipo de máquina y el estado. Por eso es importante conservar un folio que permita vincular cada registro con su archivo y comprobar después que coinciden.</p>
+          <p>La consola de respaldos plantea una cuestión parecida. Si un técnico necesita consultar ese reporte después de una interrupción, lo importante es que pueda abrir la versión correcta a tiempo. Mi primera comprobación sería restaurar el registro junto con su archivo y verificar el acceso desde una cuenta autorizada.</p>
+          <p>El material permite estudiar esas decisiones de diseño y operación. La elasticidad, la continuidad entre turnos y los beneficios del asistente siguen siendo cuestiones abiertas que requieren pruebas del servicio en funcionamiento.</p>
+        </section>
+      </article>
+
+      <article id="referencias">
+        <header class="chapter">
+          <p class="eyebrow">Fuentes de consulta</p>
+          <h1>Referencias</h1>
+          <p>El programa de la asignatura guía la organización del portafolio. La propuesta y las capturas sustentan el análisis del caso. Las publicaciones técnicas aportan las definiciones y los criterios de comparación.</p>
+        </header>
+        <section id="material">
+          <h2>Documentos académicos y del caso</h2>
+          <ol class="sources">
+            <li id="programa">Instituto Tecnológico de Saltillo (2022). <cite>Cómputo en la Nube</cite>. Programa de Ingeniería en Sistemas Computacionales, módulo de especialidad Tecnologías Inteligentes. SATCA 3-2-5. Datos y temario, pp. 1–3.</li>
+            <li id="propuesta">López Hernández, C. A. (11 de diciembre de 2026). <cite>PRISMA. Propuesta de proyecto</cite>. Documento interno. Resumen y alcance, pp. 3–11. Diseño y pruebas previstos, pp. 45–46. Riesgos de capacidad, confidencialidad y licenciamiento, pp. 48–55.</li>
+            <li id="documento"><cite>Servidor donde se almacena el programa en el servidor</cite> (s. f.). Documento de Word con cinco capturas. Las <a href="#evidencias">evidencias 01 a 05</a> conservan el orden original y omiten datos personales y operativos en esta edición pública.</li>
+          </ol>
+        </section>
+        <section id="bibliografia">
+          <h2>Bibliografía y documentación técnica</h2>
+          <ol class="sources" start="4">
+            <li id="nist-nube">Mell, P. y Grance, T. (2011). <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf" hreflang="en">The NIST Definition of Cloud Computing</a>. NIST SP 800-145, sección 2.</li>
+            <li id="nist-vm">Scarfone, K., Souppaya, M. y Hoffman, P. (2011). <a href="https://csrc.nist.gov/pubs/sp/800/125/final" hreflang="en">Guide to Security for Full Virtualization Technologies</a>. NIST SP 800-125.</li>
+            <li id="broadcom">CA Technologies. <a href="https://ftpdocs.broadcom.com/cadocs/0/CA%20Server%20Automation%2012%208-ENU/Bookshelf_Files/HTML/UIHelp/review_interactions_vcenter_components.html" hreflang="en">Review Interactions Between vCenter Server Management Components</a>. Documentación de CA Server Automation, Broadcom.</li>
+            <li id="aws">Amazon Web Services. <a href="https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/concepts.html">¿Qué es Amazon EC2?</a> Guía del usuario de Amazon Elastic Compute Cloud.</li>
+            <li id="google">Google Cloud. <a href="https://docs.cloud.google.com/appengine/docs?hl=es-419">Documentación de App Engine</a>. Plataforma administrada para aplicaciones web.</li>
+            <li id="mdn">MDN Web Docs. <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview">Descripción general de cliente-servidor</a>. Servidores web, solicitudes y respuestas HTTP.</li>
+            <li id="validacion">MDN Web Docs. <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Extensions/Forms/Form_validation">Validación de formularios en el lado del cliente</a>.</li>
+            <li id="nist-riesgos">Jansen, W. y Grance, T. (2011). <a href="https://csrc.nist.gov/pubs/sp/800/144/final" hreflang="en">Guidelines on Security and Privacy in Public Cloud Computing</a>. NIST SP 800-144.</li>
+            <li id="owasp">OWASP Foundation. <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html" hreflang="en">Authentication Cheat Sheet</a> y <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html" hreflang="en">Authorization Cheat Sheet</a>. Gestión de identidad y privilegios.</li>
+            <li id="continuidad">Swanson, M., Bowen, P., Phillips, A. W., Gallup, D. y Lynes, D. (2010). <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf" hreflang="en">Contingency Planning Guide for Federal Information Systems</a>. NIST SP 800-34 Rev. 1, secciones 3.2, 3.4 y 3.6.</li>
+            <li id="azure">Microsoft Learn. <a href="https://learn.microsoft.com/es-es/azure/architecture/guide/design-principles/scale-out">Diseño de escalado horizontal</a>. Centro de arquitectura de Azure.</li>
+            <li id="reintentos">Amazon Web Services. <a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" hreflang="en">Making retries safe with idempotent APIs</a>. Amazon Builders’ Library.</li>
+            <li id="configuracion">Wiggins, A. <a href="https://12factor.net/es/">The Twelve-Factor App</a>. Código base, dependencias, configuración y despliegue. OWASP Foundation. <a href="https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html" hreflang="en">Secrets Management Cheat Sheet</a>.</li>
+          </ol>
+        </section>
+      </article>
+
+      <nav class="pagination" aria-label="Secciones consecutivas"></nav>
+    </main>
+  </div>
+  <dialog id="buscar" aria-labelledby="titulo-busqueda">
+    <div class="dialog-head">
+      <h2 id="titulo-busqueda">Buscar en el portafolio</h2>
+      <button class="close" aria-label="Cerrar búsqueda"><svg><use href="#cerrar"/></svg></button>
+    </div>
+    <label class="search-input">
+      <svg aria-hidden="true"><use href="#lupa"/></svg>
+      <input type="search" aria-label="Término de búsqueda" placeholder="Buscar conceptos, unidades o evidencias" autocomplete="off" autofocus>
+    </label>
+    <p id="estado-busqueda" role="status"></p>
+    <ul id="resultados"></ul>
+  </dialog>
+  <dialog id="visor" aria-labelledby="titulo-visor">
+    <div class="dialog-head">
+      <h2 id="titulo-visor" aria-live="polite"></h2>
+      <button class="close" aria-label="Cerrar imagen" autofocus><svg><use href="#cerrar"/></svg></button>
+    </div>
+    <div class="stage" tabindex="0" role="region" aria-label="Imagen de la evidencia. Usa el zoom y desplázate para ver los detalles."><img alt="" draggable="false"></div>
+    <div class="viewer-tools">
+      <button id="prev" aria-label="Evidencia anterior"><svg class="back"><use href="#siguiente"/></svg></button>
+      <output id="position" aria-label="Número de evidencia"></output>
+      <button id="next" aria-label="Evidencia siguiente"><svg><use href="#siguiente"/></svg></button>
+      <span class="divider"></span>
+      <button id="less" aria-label="Reducir imagen"><svg><use href="#menos"/></svg></button>
+      <button id="fit" aria-label="Ajustar imagen a la ventana" title="Ajustar imagen">Ajustar</button>
+      <button id="more" aria-label="Ampliar imagen"><svg><use href="#mas"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

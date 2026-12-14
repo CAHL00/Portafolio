@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 282" fill="none" stroke="#2e5c8b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <title>Recursos de cómputo, almacenamiento y acceso por red</title>
+  <defs>
+    <pattern id="puntos" patternUnits="userSpaceOnUse" width="13" height="13">
+      <circle cx="1" cy="1" r=".85" stroke="none" fill="#bdd1e6"/>
+    </pattern>
+    <pattern id="rayas" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(35)">
+      <path d="M1 0 V4" stroke="#7b9ec5" stroke-width="1"/>
+    </pattern>
+    <path id="nube" d="M171 126a34 34 0 0 1-6-67 30 30 0 0 1 36-19 45 45 0 0 1 86 19 34 34 0 0 1 1 67Z"/>
+    <g id="equipo">
+      <path fill="#f6faff" d="m0 0 62-29 75 32-62 30Z"/>
+      <path fill="#dcecfb" d="m75 33 62-30v22L75 55Z"/>
+      <path fill="url(#rayas)" stroke="none" d="m75 33 62-30v22L75 55Z"/>
+      <path fill="#f6fbff" d="m0 0 75 33v22L0 22Z"/>
+      <path d="m5 18 65 29M80 47l52-25" stroke="#91b2d2" stroke-width=".9"/>
+      <g transform="matrix(1 .44 0 1 0 0)">
+        <path d="M8 7h30v6H8z" fill="#d6e9fa"/>
+        <path d="M12 10h17" stroke-width="1.1"/>
+        <circle cx="53" cy="10" r="2" fill="#669bd1"/>
+        <circle cx="61" cy="10" r="2" fill="#f6fcff"/>
+      </g>
+      <g transform="matrix(1 -.48 0 1 75 33)" stroke="#476f9c" stroke-width="1.2">
+        <path d="M9 6v9m4-9v9m4-9v9m4-9v9m4-9v9m4-9v9m4-9v9m4-9v9m4-9v9m4-9v9"/>
+        <path d="M54 10h2"/>
+      </g>
+    </g>
+    <g id="disco">
+      <path d="M0 0v24a48 16 0 0 0 96 0V0Z" fill="#f3f8ff"/>
+      <path d="M63 15v24Q95 35 96 24V0Z" fill="#c7dff4" stroke="none"/>
+      <path d="M71 13v24Q95 35 96 24V0Z" fill="url(#rayas)" stroke="none"/>
+      <path d="M0 0v24a48 16 0 0 0 96 0V0"/>
+      <ellipse cx="48" cy="0" rx="48" ry="16" fill="#e1effb"/>
+      <path d="M6 29q16 10 45 8m7-.3 2-.1" stroke-width="1" stroke="#8aaed1"/>
+      <circle cx="16" cy="22" r="2" fill="#578fc7"/>
+      <circle cx="24" cy="24.5" r="2" fill="#fff"/>
+    </g>
+    <g id="nodo">
+      <circle r="3.7" fill="#fff"/>
+      <circle r="1.6" fill="#5589c0" stroke="none"/>
+    </g>
+  </defs>
+  <path fill="url(#puntos)" stroke="none" d="M8 75h50V35h88V6h191v31h70v39h42v126h-55v40h-68v25H142v-24H38v-41H8Z"/>
+  <g stroke="#aec5de" stroke-width="1">
+    <path d="m9 200 152 70m-49-13L440 109m-137 154 150-67M30 95l336 154m-193-11 53 25m24-15 69-33m-144-1L41 154"/>
+    <path d="M108 42h10m-5-5v10m272 5h10m-5-5v10M23 110h10m-5-5v10m390 96h10m-5-5v10M137 258h10m-5-5v10"/>
+  </g>
+  <g stroke="#5687bc" stroke-width="1.55">
+    <path d="M187 110v34l-51 24m144-51v26l65 30M230 116v87"/>
+    <path d="M158 76h-50a11 11 0 0 0-11 11v51m205-62h60a10 10 0 0 1 10 10v56" stroke-dasharray="4 5"/>
+    <path d="m96 182 101 47m186-51-96 49"/>
+    <path d="M154 94h-24q-8 0-8 8v16m190-24h30q8 0 8 8v8"/>
+    <use xlink:href="#nodo" x="97" y="100"/><use xlink:href="#nodo" x="372" y="98"/>
+    <use xlink:href="#nodo" x="187" y="144"/><use xlink:href="#nodo" x="280" y="143"/>
+    <use xlink:href="#nodo" x="230" y="146"/><use xlink:href="#nodo" x="160" y="212"/>
+    <use xlink:href="#nodo" x="317" y="212"/>
+  </g>
+  <g stroke-width="1.85">
+    <use xlink:href="#nube" x="-7" y="6" fill="#c9dff4"/>
+    <use xlink:href="#nube" x="-7" y="6" fill="url(#rayas)"/>
+    <use xlink:href="#nube" fill="#f7fbff"/>
+    <path d="M171 120a28 28 0 0 1-6-55m5-1a24 24 0 0 1 34-17 39 39 0 0 1 77 12m8 6a28 28 0 0 1 2 55H171" stroke-width="1" stroke="#bbd4ed"/>
+    <path d="M165 59a32 32 0 0 1 11 0m25-19a43 43 0 0 0-3 11m89 8q-7 0-13 3" stroke-width="1.4"/>
+  </g>
+  <path fill="#e0edfb" stroke="none" d="m13 198 82-39 94 39-85 39Zm145 40 82-39 85 38-83 40Z"/>
+  <use xlink:href="#equipo" x="31" y="173"/>
+  <use xlink:href="#equipo" x="31" y="146"/>
+  <use xlink:href="#equipo" x="31" y="119"/>
+  <path d="m44 119 49-23 62 26-49 24Z" stroke-width="1" stroke="#9dbbdd"/>
+  <ellipse cx="376" cy="204" rx="56" ry="18" fill="#e1edfb" stroke="none"/>
+  <use xlink:href="#disco" x="326" y="172"/>
+  <use xlink:href="#disco" x="326" y="144"/>
+  <use xlink:href="#disco" x="326" y="116"/>
+  <ellipse cx="374" cy="116" rx="40" ry="11.5" fill="#f7fbff" stroke="#83a9ce" stroke-width="1.1"/>
+  <g transform="translate(153 194)">
+    <path d="M1 36v6l79 35 72-33v-6Z" fill="#b7d4ef"/>
+    <path d="m1 36 71-33 80 35-72 33Z" fill="#eef6ff"/>
+    <path d="m17 35 51-24 57 25-51 24Z" fill="#d3e6fa" stroke-width="1.2"/>
+    <path d="m27 31 57 25m-46-30 57 25m-46-30 57 25m-46-30 57 25M26 39l51-24M35 43l51-24M44 47l51-24M53 51l51-24M62 55l51-24m-31 0 13 6" stroke-width=".95"/>
+    <path d="m91 58 31-14 10 4-31 14Z" stroke="#7e9fc0" stroke-width="1.05"/>
+    <path d="m72 3 9-61 5-2 79 35-9 62-4 1Z" fill="#8cb6df"/>
+    <path d="m72 3 9-61 80 35-9 61Z" fill="#d3e7fa"/>
+    <path d="m78 0 7-51 70 31-7 51Z" fill="#fafcff"/>
+    <path d="m80-4 65 29 7-44m-86 87 7 3" stroke="#a4c4e4" stroke-width="1.1"/>
+    <path d="m156 32 8-55m-80-34 3-1"/>
+  </g>
+</svg>
